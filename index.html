@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ovil Oil | Premium Olives & Oils</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Ovil<span>Oil</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Nature's Liquid Gold</h1>
+            <p>Experience the finest, hand-picked olives blended into premium achar and pure oils. Elevate your culinary journey today.</p>
+            <a href="#products" class="cta-btn">Shop Now</a>
+        </div>
+        <div class="hero-image-wrapper">
+             <img src="hero_image_1773253788577.png" alt="Ovil Oil Poured from fresh olives">
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="section-title">
+            <h2>Our Premium Selection</h2>
+            <p>From the grove to your table, crafted with passion.</p>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="ovil_achar_1773253828075.png" alt="Ovil Achar">
+                </div>
+                <div class="card-content">
+                    <h3>Ovil Achar</h3>
+                    <p class="desc">Spicy, tangy, and authentic olive pickle to kick up your meals.</p>
+                    <p class="price">$12.99</p>
+                    <button class="buy-btn" data-product="Ovil Achar">Buy Now</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="ovil_oil_1773253849870.png" alt="Ovil Oil">
+                </div>
+                <div class="card-content">
+                    <h3>Ovil Oil</h3>
+                    <p class="desc">100% Extra-virgin olive oil. Smooth, rich, and naturally pure.</p>
+                    <p class="price">$24.99</p>
+                    <button class="buy-btn" data-product="Ovil Oil">Buy Now</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="ovil_olives_1773253869627.png" alt="Ovil (Olives)">
+                </div>
+                <div class="card-content">
+                    <h3>Ovil (Olives)</h3>
+                    <p class="desc">Handpicked raw green and black olives, perfect for snacking.</p>
+                    <p class="price">$9.99</p>
+                    <button class="buy-btn" data-product="Ovil (Olives)">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <p>&copy; 2026 Ovil Oil. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Buy form Modal -->
+    <div id="buy-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Complete Your Purchase</h2>
+            <p id="selected-product-text">You are buying: <strong><span id="display-product"></span></strong></p>
+            
+            <form id="purchase-form">
+                <div class="form-group">
+                    <label for="product-select">Product:</label>
+                    <select id="product-select" name="product" required>
+                        <option value="Ovil Achar">Ovil Achar</option>
+                        <option value="Ovil Oil">Ovil Oil</option>
+                        <option value="Ovil (Olives)">Ovil (Olives)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Shipping Address:</label>
+                    <textarea id="address" name="address" rows="3" placeholder="123 Olive St, City, Country" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Confirm Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
